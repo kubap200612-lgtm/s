@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "autokuznia",
+  "version": "${version}",
+  "name": "AutoKuźnia",
+  "description": "Automatycznie trafia w środek w minigrze Kuźnia (IDEALNIE / DOBRZE).",
+  "authors": ["CreatorS"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.creators.autokuznia.AutoKuzniaClient"]
+  },
+  "mixins": ["autokuznia.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
